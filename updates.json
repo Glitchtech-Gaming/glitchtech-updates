@@ -5,8 +5,8 @@
       "product": "Glitchtech System Care",
       "latest_version": "1.1.0",
       "released": "2026-01-18",
-      "page_url": "https://glitchtechgaming.com/software/system-care",
-      "download_url": "https://updates.glitchtechgaming.com/downloads/GlitchtechSystemCareSetup.exe",
+      "page_url": "https://staging2.glitchtechgaming.com/software/system-care",
+      "download_url": "https://staging2.glitchtechgaming.com/downloads/GlitchtechSystemCareSetup.exe",
       "notes": [
         "Improved Network Analyzer",
         "Fixed Services Manager UI",
